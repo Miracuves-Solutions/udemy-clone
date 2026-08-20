@@ -1,11 +1,11 @@
 # Udemy Clone — White-Label EdTech & E-Learning Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxedu.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/udemy-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/udemy-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/udemy-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/udemy-clone/#features)
 
-**MXEdu** is a production-ready, white-label Udemy clone: a complete edtech platform with courses, live classes, quizzes, and instructor dashboard — delivered with **100% source code ownership** in **6 working days**.
+**MXDemo** is a production-ready, white-label Udemy clone: a complete edtech platform with courses, live classes, quizzes, and instructor dashboard — delivered with **100% source code ownership** in **6 working days**.
 
 > 🎓 **See it running before you talk to anyone.** Live learner app, instructor dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/udemy-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 Learner App | [mas.mimeld.com](https://mas.mimeld.com) | Browse courses, enrol, watch, take quizzes |
-| 🌐 Web Portal | [mxedu.mimeld.com](https://mxedu.mimeld.com) | Full learner experience in browser |
+| 🌐 Web Portal | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full learner experience in browser |
 | 🎓 Instructor Dashboard | [Solution page → Demo](https://miracuves.com/udemy-clone#demo) | Courses, students, earnings, analytics |
 | 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/udemy-clone#demo) | Courses, instructors, payments, analytics |
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/udemy-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/udemy-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom edtech platforms run $80k–$400k and 6–12 months. A proven white-label
 ## 📚 Resources
 
 - 📖 [Udemy Clone — Full Solution Page](https://miracuves.com/udemy-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does an EdTech App Cost in 2026?](https://miracuves.com/udemy-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Udemy Clone Script in 2026](https://miracuves.com/udemy-clone/blog/) features, pricing & launch guide
-- 🧠 [Adaptive Video: Why EdTech Pipelines Should Look Like Netflix's](https://miracuves.com/udemy-clone/blog/) HLS, DRM, cost math
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/udemy-clone/facts/) every claim we make, verified
+- 💰 [How Much Does an EdTech App Cost in 2026?](https://miracuves.com/udemy-clone#features) pricing breakdown & what's included
+- 📝 [Best Udemy Clone Script in 2026](https://miracuves.com/udemy-clone#features) features, pricing & launch guide
+- 🧠 [Adaptive Video: Why EdTech Pipelines Should Look Like Netflix's](https://miracuves.com/udemy-clone#features) HLS, DRM, cost math
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/udemy-clone#faq) every claim we make, verified
+- 💻 [Udemy Clone — Technical Stack](https://miracuves.com/udemy-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Udemy Clone — How It Works / User Flow](https://miracuves.com/udemy-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom edtech platforms run $80k–$400k and 6–12 months. A proven white-label
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/udemy-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/udemy-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: udemy clone, udemy clone script, edtech, online learning, LMS, white label Udemy, course marketplace, Flutter edtech app, Node.js LMS*
 
@@ -106,9 +108,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Udemy Clone
-{MX_NAME}         MXEdu
+{MX_NAME}         MXDemo
 {CATEGORY}        EdTech & E-Learning Platform
-{DEMO_WEB}        mxedu.mimeld.com
+{DEMO_WEB}        mxdemo.mimeld.com
 {PRICE}           $2,899
 {SLUG}            udemy-clone
 {SOLUTION_URL}    https://miracuves.com/udemy-clone/
